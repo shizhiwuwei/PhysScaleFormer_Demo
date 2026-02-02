@@ -1,0 +1,2 @@
+structure_length (m),structure_width (m),number_of_truss_panels,elastic_modulus (GPa),yield_strength (MPa),mean_wind_speed (m/s),wind_angle (бу),wind_area (%)
+55.16,4,1,210,400,20,90,100
